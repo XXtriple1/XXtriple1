@@ -6,7 +6,7 @@
 
            
   <p align=“center”>     ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ 
-	  <p align=“center”><a href=“https://psychobunnyx.straw.page”>ʚɞ 𝔰𝔱𝔯𝔞𝔴</a>
+	<p align=“center”>  　　 <a href=“psychobunnyx.strawpage.com”>𝔰𝔱𝔯𝔞𝔴𑣲</a>
 
 		
   <p align=“right”> 
